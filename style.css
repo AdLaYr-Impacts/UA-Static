@@ -444,22 +444,20 @@ nav{
 }
 /* ------ Clients Section ------ */
 #clients {
-  background-color: #212a35;
-  padding: 20px 0;
+    background-color: #212a35;
+    padding: 20px 0;
 }
-
+#clients .row {
+    flex-wrap: wrap;
+}
 #clients img {
-  max-height: 120px;
-  width: auto;
-  transition: transform 0.3s ease-in-out;
+    max-height: 150px;
+    width: auto;
+    transition: transform 0.3s ease-in-out;
 }
 
 #clients img:hover {
-  transform: scale(1.1);
-}
-
-.swiper-button-next, .swiper-button-prev {
-  color: #fff; /* White navigation arrows */
+    transform: scale(1.1);
 }
 
 /* ------ Our Projects ------ */

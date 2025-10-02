@@ -137,19 +137,3 @@ function showAlert(message, success) {
 function closeAlert() {
     document.getElementById("custom-alert").style.display = "none";
 }
-
-// to implement clients logo scroll
-var swiper = new Swiper(".mySwiper", {
-slidesPerView: 5,  // Show 5 logos on desktop
-spaceBetween: 20,
-navigation: {
-    nextEl: ".swiper-button-next",
-    prevEl: ".swiper-button-prev",
-},
-breakpoints: {
-    320: { slidesPerView: 2 },   // Mobile
-    576: { slidesPerView: 3 },   // Small tablets
-    768: { slidesPerView: 4 },   // Tablets
-    992: { slidesPerView: 5 }    // Desktop
-}
-});
