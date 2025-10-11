@@ -1237,6 +1237,9 @@ footer{
     #pro-img_15 {
         height: auto;
     }
+    #ic-3{
+        margin-top: -50px;
+    }
     #projects {
         text-align: center;
         margin: 20px 0;
