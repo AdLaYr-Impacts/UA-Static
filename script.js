@@ -109,7 +109,7 @@ window.addEventListener("scroll", function () {
 });
 
 // Form Interaction - Mail & Whatsapp
-const scriptURL = "https://script.google.com/macros/s/AKfycbxu6FT_bbfCK425O9qbUqeglxXfwBnjYkDS_zyqWkCBXkP57NYzyfxG9ER4YDX1dheM/exec";
+const scriptURL = "https://script.google.com/macros/s/AKfycbzXYnC0D5Rul3jlZfVdu5Ou3qB7oCz7I7dLFTLpalqrWFyOiVeMh91V-rfVFxT--UtqdA/exec";
 const form = document.getElementById("contact-form");
 form.addEventListener("submit", (e) => {
     e.preventDefault();
