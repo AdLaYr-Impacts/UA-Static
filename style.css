@@ -515,6 +515,29 @@ nav{
     margin-top: 10%;
     height: 45%;
 }
+#ic-3{
+    margin-top: 130px;
+}
+#pro-img_21{
+    height: 110%;
+}
+#pro-img_25{
+    height: 70%;
+    margin-top: 5%;
+}
+#pro-img_26{
+    height: 40%;
+}
+#pro-img_23{
+    height: 70%;
+    margin-bottom: 5%;
+}
+#pro-img_24{
+    height: 40%;
+}
+#pro-img_22{
+    height: 112%;
+}
 /* ------ Teximonals ------ */
 #teximonials, #teximonals{
     margin-top: 150px;
@@ -527,7 +550,7 @@ nav{
 #testimonial-head{
     font-weight: 700;
     font-style: italic;
-    color:#e479c9;
+    color:#f88c28;
 }
 #quote{
     height: 70%;
@@ -577,7 +600,7 @@ nav{
 .image-box {
     width: 55px;
     height: 55px;
-    border: 2px solid #e479c9;
+    border: 2px solid #f88c28;
     border-radius: 8px;
     display: flex;
     align-items: center;
@@ -622,7 +645,7 @@ nav{
 .blog-section h6 {
     font-weight: 700;
     font-style: italic;
-    color:#e479c9;
+    color:#f88c28;
     text-transform: uppercase;
     letter-spacing: 1px;
 }
@@ -688,7 +711,7 @@ nav{
 #connect-head{
     font-weight: 700;
     font-style: italic;
-    color:#e479c9;
+    color:#f88c28;
 }
 #connect-sect div h1{
     color: #212a35;
@@ -814,14 +837,14 @@ input:focus, textarea:focus {
     margin-top: 15px;
     padding: 8px 20px;
     border: none;
-    background: #811178;
+    background: #f88c28;
     color: white;
     font-size: 16px;
     border-radius: 5px;
     cursor: pointer;
   }
   .custom-alert-content button:hover {
-    background: #fa4fcf;
+    background: #be5e04;
   }
 
 /* ------- Footer Section ------ */
@@ -856,7 +879,7 @@ footer{
     font-size: 12px;
     font-style: italic;
     margin-top: -3%;
-    color: #811178;
+    color: #f88c28;
 }
 #footer-about{
     text-align: justify;
@@ -876,7 +899,7 @@ footer{
     transform: translateY(-5px);
 }
 #social a i{
-    color: #811178;
+    color: #f88c28;
     font-size: 22px;
     padding: 18px 15px;
     margin-left: -5%;
@@ -894,7 +917,7 @@ footer{
     content: '';
     width: 40%;
     height: 4px;
-    background: #811178;
+    background: #f88c28;
     position: absolute;
     left: 2px;
     bottom: -10px;
@@ -912,7 +935,7 @@ footer{
     transition: color 0.3s, transform 0.5s;
 }
 #quick-links p a:hover{
-    color: #fa4fcf;
+    color: #f88c28;
 }
 #our-services h4{
     position: relative;
@@ -922,7 +945,7 @@ footer{
     content: '';
     width: 38%;
     height: 4px;
-    background: #811178;
+    background: #f88c28;
     position: absolute;
     left: 2px;
     bottom: -10px;
@@ -940,7 +963,7 @@ footer{
     transition: color 0.3s ease-in-out;
 }
 #our-services p a:hover{
-    color: #fa4fcf;
+    color: #f88c28;
 }
 
 #get-in-touch h4{
@@ -951,7 +974,7 @@ footer{
     content: '';
     width: 35%;
     height: 4px;
-    background: #811178;
+    background: #f88c28;
     position: absolute;
     left: 2px;
     bottom: -10px;
@@ -969,7 +992,7 @@ footer{
     transition: color 0.3s ease-in-out;
 }
 #get-in-touch p a:hover{
-    color: #fa4fcf;
+    color: #f88c28;
 }
 #add-foot{
     margin-left: 29px;
@@ -983,7 +1006,7 @@ footer{
     text-align: center;
 }
 #adlayr a{
-    color: #811178;
+    color: #f88c28;
     text-decoration: none;
     transition: color 0.3s ease-in-out;
 }
